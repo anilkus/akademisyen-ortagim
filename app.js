@@ -124,11 +124,11 @@ function toggleMethod(m) {
   }
 
   const labels   = { cv:null, li:'LinkedIn profil linkinizi girin:', sc:'Scopus Author ID\'nizi girin:', or:'ORCID numaranızı girin (0000-xxxx-xxxx-xxxx):', gh:'GitHub kullanıcı adınızı girin:' };
-  const defaults = { cv:null, li:'https://linkedin.com/in/kullanici-adi', sc:'12345678900', or:'0000-0001-2345-6789', gh:'kullanici-adi' };
+  const defaults = { cv:null, li: EN ? 'https://linkedin.com/in/username' : 'https://linkedin.com/in/kullanici-adi', sc:'12345678900', or:'0000-0001-2345-6789', gh: EN ? 'username' : 'kullanici-adi' };
 
   let value;
   if (m === 'cv') {
-    value = 'ozgecmis.pdf';
+    value = EN ? 'cv.pdf' : 'ozgecmis.pdf';
   } else {
     value = window.prompt(labels[m], defaults[m]);
     if (value === null || !value.trim()) return;
@@ -543,14 +543,14 @@ function renderUnis(q) {
   const grid = document.getElementById('uni-grid');
   grid.innerHTML = '';
   const lower = q.toLowerCase();
-  UNIS.filter(u => !q || u.name.toLowerCase().includes(lower) || u.city.toLowerCase().includes(lower)).forEach(u => {
+  UNIS.filter(u => !q || u.name.toLowerCase().includes(lower) || cevir(u.name).toLowerCase().includes(lower) || u.city.toLowerCase().includes(lower)).forEach(u => {
     const card = document.createElement('div');
     card.className = 'uc';
     card.innerHTML = `
       <div class="uc-name">${u.name}</div>
       <div class="uc-city">${u.city}</div>
       <div class="uc-stats">
-        <div class="uc-s">Akademisyen: <span>${u.aka.toLocaleString('tr')}</span></div>
+        <div class="uc-s">Akademisyen: <span>${u.aka.toLocaleString(EN ? 'en' : 'tr')}</span></div>
         <div class="uc-s">Proje: <span>${u.prj}</span></div>
       </div>
       <div class="uc-tags">${u.tags.map(t => `<span class="uc-tag">${t}</span>`).join('')}</div>`;

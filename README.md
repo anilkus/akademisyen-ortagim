@@ -8,6 +8,8 @@
 
 Two researchers in neighbouring offices may never learn that they could build something together. This prototype explores matching academics by research area on a map of Turkey.
 
+The interface is in Turkish and English (`dil.js`); switch with the button or `?lang=en`.
+
 **Features**
 
 - Profile from a CV, LinkedIn, ORCID, Scopus or GitHub
@@ -24,6 +26,8 @@ Two researchers in neighbouring offices may never learn that they could build so
 ## Deutsch
 
 Zwei Forschende in benachbarten Büros erfahren vielleicht nie, dass sie gemeinsam etwas aufbauen könnten. Dieser Prototyp erprobt, wie sich Forschende nach Fachgebiet auf einer Türkeikarte zusammenbringen lassen.
+
+Die Oberfläche gibt es auf Türkisch und Englisch (`dil.js`); Wechsel per Knopf oder `?lang=en`.
 
 **Funktionen**
 
@@ -42,6 +46,8 @@ Zwei Forschende in benachbarten Büros erfahren vielleicht nie, dass sie gemeins
 
 Dos investigadores en despachos contiguos pueden no enterarse nunca de que podrían crear algo juntos. Este prototipo explora cómo emparejar académicos por área de investigación en un mapa de Turquía.
 
+La interfaz está en turco e inglés (`dil.js`); se cambia con el botón o con `?lang=en`.
+
 **Funciones**
 
 - Perfil a partir de un CV, LinkedIn, ORCID, Scopus o GitHub
@@ -58,6 +64,8 @@ Dos investigadores en despachos contiguos pueden no enterarse nunca de que podr�
 ## Türkçe
 
 Yan yana odalarda çalışan iki araştırmacı, birlikte bir şey üretebileceklerini hiç öğrenmeyebilir. Bu prototip, akademisyenleri araştırma alanına göre Türkiye haritasında eşleştirme fikrini deniyor.
+
+Arayüz Türkçe ve İngilizce (`dil.js`); düğmeyle ya da `?lang=en` ile değişir.
 
 **Özellikler**
 
