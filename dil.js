@@ -53,13 +53,14 @@ const S={
 "Eşleşmeler": "Matches",
 "Profil ekleyince başlıyor": "Starts when you add a profile",
 "Tamamlanan & Devam Eden Projeler": "Completed & Ongoing Projects",
-"Platformdan doğan akademik işbirlikleri": "Sample collaborations",
+"Örnek projeler, gerçek işbirlikleri değildir": "Sample projects, not real collaborations",
 "Tümü": "All",
 "Makale": "Paper",
 "Sempozyum": "Symposium",
 "Diğer": "Other",
 "Türkiye Üniversiteleri": "Universities of Türkiye",
-"218 üniversite · Akademisyen profilleri ve araştırma odakları": "218 universities · Academic profiles and research focus",
+"Örnek liste · Sayılar temsilidir": "Sample list · The numbers are illustrative",
+"Bu bir demodur. Kişiler, projeler, eşleşmeler ve sayılar örnek veridir; hiçbir yere teklif ya da ödeme gitmez.": "This is a demo. People, projects, matches and numbers are sample data; no proposal or payment is sent anywhere.",
 "Üniversite veya şehir ara…": "Search a university or city…",
 "Eşleşmeyi Kabul Et →": "Accept Match →",
 "Geç": "Skip",
@@ -276,8 +277,8 @@ const cevir=window.cevir=s=>{
   if(v===null&&window.__eksik)__eksik(k);
   return v===null?s:s.match(/^\s*/)[0]+v+s.match(/\s*$/)[0]};
 window.dilDegis=()=>{const y=EN?'tr':'en';try{localStorage.setItem('dil',y)}catch(e){}const u=new URL(location.href);u.searchParams.set('lang',y);location.href=u.href};
-const kur=()=>{const b=document.createElement('button');b.id='dilDugme';b.type='button';b.lang=EN?'tr':'en';b.textContent=EN?'Türkçe':'English';b.onclick=dilDegis;
-  b.style.cssText='position:fixed;right:12px;bottom:12px;z-index:9998;font:600 13px/1 system-ui,sans-serif;padding:9px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.55);background:#111;color:#fff;cursor:pointer;width:auto;margin:0;letter-spacing:0;text-transform:none';document.body.append(b)};
+const kur=()=>{const v=document.createElement('a');v.id='anilApps';v.href='https://anilkus.github.io/anilapps/';v.textContent='← Anıl Apps';const b=document.createElement('button');b.id='dilDugme';b.type='button';b.lang=EN?'tr':'en';b.textContent=EN?'Türkçe':'English';b.onclick=dilDegis;
+  b.style.cssText='position:fixed;right:12px;bottom:12px;z-index:9998;font:600 13px/1 system-ui,sans-serif;padding:9px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.55);background:#111;color:#fff;cursor:pointer;width:auto;margin:0;letter-spacing:0;text-transform:none';v.style.cssText=b.style.cssText.replace(/right:\s*12px/,'left:12px')+';text-decoration:none';document.body.append(v,b)};
 document.readyState==='loading'?addEventListener('DOMContentLoaded',kur):kur();
 if(!EN)return;
 document.documentElement.lang='en';

@@ -53,12 +53,7 @@
         <button class="hbtn hbtn-g" onclick="gp('match')">Eşleşme Başlat</button>
         <button class="hbtn hbtn-o" onclick="gp('proj')">Örnek Projeleri Gör</button>
       </div>
-      <div class="stats-row">
-        <div class="stat"><div class="stat-n">4.2K</div><div class="stat-l">Akademisyen</div></div>
-        <div class="stat"><div class="stat-n">218</div><div class="stat-l">Üniversite</div></div>
-        <div class="stat"><div class="stat-n">1.1K</div><div class="stat-l">Eşleşme</div></div>
-        <div class="stat"><div class="stat-n">340</div><div class="stat-l">Aktif Proje</div></div>
-      </div>
+      <p class="demo-not" style="max-width:480px;margin:32px auto 0;padding:12px 16px;border:1px solid var(--w2);border-radius:var(--r);color:var(--tx2);font-size:13px;line-height:1.6">Bu bir demodur. Kişiler, projeler, eşleşmeler ve sayılar örnek veridir; hiçbir yere teklif ya da ödeme gitmez.</p>
       <div class="field-tags">
         <span class="ftag ft-g">Yapay Zeka</span>
         <span class="ftag ft-t">Biyomedikal</span>
@@ -145,7 +140,7 @@
   <div class="page" id="pg-proj">
     <div class="proj-pg">
       <h2 class="pg-h">Tamamlanan &amp; Devam Eden Projeler</h2>
-      <p class="pg-sub">Platformdan doğan akademik işbirlikleri</p>
+      <p class="pg-sub">Örnek projeler, gerçek işbirlikleri değildir</p>
       <div class="proj-filters">
         <button class="pf on" onclick="filterProj(this,'all')">Tümü</button>
         <button class="pf" onclick="filterProj(this,'tubitak')">TÜBİTAK</button>
@@ -161,7 +156,7 @@
   <div class="page" id="pg-uni">
     <div class="uni-pg">
       <h2 class="pg-h">Türkiye Üniversiteleri</h2>
-      <p class="pg-sub">218 üniversite · Akademisyen profilleri ve araştırma odakları</p>
+      <p class="pg-sub">Örnek liste · Sayılar temsilidir</p>
       <input class="uni-search" type="text" placeholder="Üniversite veya şehir ara…" oninput="filterUni(this.value)" />
       <div class="uni-grid" id="uni-grid"></div>
     </div>
