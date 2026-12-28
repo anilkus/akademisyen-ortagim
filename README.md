@@ -1,105 +1,77 @@
-# Akademisyen Ortağım
+# Akademisyen Ortağım (Academic Partner)
 
-<div align="center">
+[English](#english) · [Deutsch](#deutsch) · [Español](#español) · [Türkçe](#türkçe)
 
-**🇹🇷 Türkiye Akademik Eşleştirme Platformu**
+**https://anilkus.github.io/akademisyen-ortagim/**
 
-*Büyük bilim, büyük ortaklıkla üretilir.*
+## English
 
----
+Two researchers in neighbouring offices may never learn that they could build something together. This prototype explores matching academics by research area on a map of Turkey.
 
-[Canlı Demo](https://anilkus.github.io/bilimag) · 
+**Features**
 
-</div>
+- Profile from a CV, LinkedIn, ORCID, Scopus or GitHub
+- Compatibility scores and matches shown on a map
+- Proposal templates for a TÜBİTAK project, a joint paper or a conference talk
+- Pages for example projects and universities
 
----
+**Good to know**
 
-## 🇹🇷 Türkçe
+- **This is a demo.** The people, matches and figures in it are sample data, and no message is sent to anyone.
+- Planned: real accounts, CV analysis, ORCID and LinkedIn integration, e-mail notifications.
+- Plain HTML, CSS and JavaScript.
 
-### Nedir?
+## Deutsch
 
-Türkiye'de binlerce akademisyen var — ama birbirini tanımıyor. Aynı üniversitede bile yan yana çalışan iki araştırmacı, ortak projeler üretebilecekken fırsatı kaçırabiliyor. **Akademisyen Ortağım**, bu kopukluğu gidermek için tasarlandı.
+Zwei Forschende in benachbarten Büros erfahren vielleicht nie, dass sie gemeinsam etwas aufbauen könnten. Dieser Prototyp erprobt, wie sich Forschende nach Fachgebiet auf einer Türkeikarte zusammenbringen lassen.
 
-CV'ni, LinkedIn profilini, ORCID veya Scopus kimliğini platforma ekle. Sistem araştırma alanlarını, yayın geçmişini ve hibe deneyimini analiz ederek seni Türkiye haritası üzerinde en uyumlu akademisyenlerle eşleştiriyor. Eşleşme gerçekleştiğinde iki taraf da haberdar oluyor ve hazır şablonlar üzerinden doğrudan işbirliği teklifinde bulunabiliyorlar.
+**Funktionen**
 
-### Özellikler
+- Profil aus Lebenslauf, LinkedIn, ORCID, Scopus oder GitHub
+- Passungswerte und Treffer auf einer Karte
+- Vorlagen für ein TÜBİTAK-Projekt, einen gemeinsamen Artikel oder einen Konferenzbeitrag
+- Seiten für Beispielprojekte und Universitäten
 
-- **Esnek Profil Ekleme** — CV (PDF/DOCX), LinkedIn, Scopus, ORCID veya GitHub. Hepsi opsiyonel; en az biri yeterli.
-- **Akıllı Eşleştirme** — Araştırma alanı, yayın profili ve hibe geçmişine göre uyum skoru hesaplanır.
-- **Türkiye Haritası** — Eşleşmeler interaktif harita üzerinde görselleştirilir, elmas animasyonuyla kutlanır.
-- **Ücretsiz Başlangıç** — İlk 5 eşleşme tamamen ücretsiz. Devamı için yıllık üyelik.
-- **İşbirliği Şablonları** — TÜBİTAK projesi, ortak makale, sempozyum bildirisi veya serbest teklif. Her birinde görev dağılımı, yazar sırası, bütçe ve kurum bilgileri yapılandırılmış şekilde doldurulur.
-- **Projeler Sayfası** — Platformdan doğan tamamlanmış ve devam eden işbirlikleri.
-- **Üniversiteler Sayfası** — Türkiye'deki 218 üniversite hakkında özet bilgi ve arama.
+**Gut zu wissen**
 
-### Kullanım
+- **Dies ist eine Demo.** Personen, Treffer und Zahlen sind Beispieldaten, und es wird keine Nachricht verschickt.
+- Geplant: echte Konten, Lebenslaufanalyse, Anbindung an ORCID und LinkedIn, E-Mail-Benachrichtigungen.
+- Reines HTML, CSS und JavaScript.
 
-1. **Profil ekle** — CV veya profil linkini yükle
-2. **Eşleşmeleri bul** — Sistem analiz eder ve haritada gösterir
-3. **Profili incele** — Araştırma alanı, yayınlar, hibe geçmişi
-4. **Eşleşmeyi kabul et** — Karşı tarafa bildirim gider
-5. **İşbirliği teklif et** — Şablonu seç, doldur, gönder
+## Español
 
-### Teknoloji
+Dos investigadores en despachos contiguos pueden no enterarse nunca de que podrían crear algo juntos. Este prototipo explora cómo emparejar académicos por área de investigación en un mapa de Turquía.
 
-Saf HTML, CSS ve JavaScript. Harici kütüphane bağımlılığı yok. Google Fonts dışında her şey yerel. GitHub Pages ile sıfır maliyetle barındırılır.
+**Funciones**
 
-### Yol Haritası
+- Perfil a partir de un CV, LinkedIn, ORCID, Scopus o GitHub
+- Índices de compatibilidad y coincidencias sobre un mapa
+- Plantillas para un proyecto TÜBİTAK, un artículo conjunto o una ponencia
+- Páginas de proyectos de ejemplo y universidades
 
-- [ ] Gerçek kullanıcı kayıt ve giriş sistemi
-- [ ] Anthropic Claude API ile CV otomatik analizi
-- [ ] LinkedIn ve ORCID API entegrasyonu
-- [ ] E-posta bildirimleri
-- [ ] Mobil uygulama
-- [ ] TÜBİTAK proje veritabanı entegrasyonu
+**Conviene saber**
 
----
+- **Es una demo.** Las personas, coincidencias y cifras son datos de ejemplo y no se envía ningún mensaje.
+- Previsto: cuentas reales, análisis de CV, integración con ORCID y LinkedIn, avisos por correo.
+- HTML, CSS y JavaScript puros.
 
-## 🇬🇧 English
+## Türkçe
 
-### What is it?
+Yan yana odalarda çalışan iki araştırmacı, birlikte bir şey üretebileceklerini hiç öğrenmeyebilir. Bu prototip, akademisyenleri araştırma alanına göre Türkiye haritasında eşleştirme fikrini deniyor.
 
-Turkey has thousands of active researchers — but most of them don't know each other. Two scientists working in adjacent offices may never realise they could build something extraordinary together. **Akademisyen Ortağım** (Academic Partner) was built to fix that.
+**Özellikler**
 
-Upload your CV, LinkedIn profile, ORCID or Scopus ID. The platform analyses your research areas, publication history and grant experience, then matches you with compatible academics displayed visually on an interactive map of Turkey. When a match is made, both parties are notified and can immediately start a structured collaboration proposal using ready-made templates.
+- CV, LinkedIn, ORCID, Scopus ya da GitHub'dan profil
+- Harita üzerinde uyum puanları ve eşleşmeler
+- TÜBİTAK projesi, ortak makale ya da bildiri için teklif şablonları
+- Örnek projeler ve üniversiteler sayfaları
 
-### Features
+**Bilmekte fayda var**
 
-- **Flexible Profile Input** — CV (PDF/DOCX), LinkedIn, Scopus, ORCID, or GitHub. All optional; at least one is enough.
-- **Smart Matching** — Compatibility score calculated from research area overlap, publication profile and grant history.
-- **Turkey Map Visualisation** — Matches appear as interactive nodes on a map, celebrated with a diamond burst animation.
-- **Free to Start** — First 5 profile views are completely free. Annual membership for unlimited access.
-- **Collaboration Templates** — TÜBİTAK grant proposal, co-authored paper, conference presentation, or open proposal. Each template collects structured data: role assignments, author order, budget breakdown, institutional info.
-- **Projects Page** — Browse real collaborations born on the platform, both completed and ongoing.
-- **Universities Page** — Overview of 218 Turkish universities with researcher counts and focus areas.
-
-### How it works
-
-1. **Add your profile** — Upload a CV or paste a profile link
-2. **Find matches** — The system analyses and plots matches on the map
-3. **Browse a profile** — See research areas, publications and grant history
-4. **Accept the match** — The other party receives a notification
-5. **Send a collaboration proposal** — Choose a template, fill it in, send
-
-### Tech Stack
-
-Pure HTML, CSS and vanilla JavaScript. Zero external library dependencies (Google Fonts only). Hosted on GitHub Pages at no cost.
-
-### Roadmap
-
-- [ ] Real user authentication and registration
-- [ ] CV auto-analysis via Anthropic Claude API
-- [ ] LinkedIn and ORCID API integration
-- [ ] Email notifications
-- [ ] Mobile application
-- [ ] TÜBİTAK project database integration
+- **Bu bir demodur.** İçindeki kişiler, eşleşmeler ve sayılar örnek veridir, kimseye mesaj gönderilmez.
+- Planlananlar: gerçek üyelik, CV analizi, ORCID ve LinkedIn bağlantısı, e-posta bildirimleri.
+- Saf HTML, CSS ve JavaScript.
 
 ---
 
-<div align="center">
-
-
-
-*Made in Turkey · MIT License · Contributions welcome*
-
-</div>
+[Anıl Kuş](https://anilkus.github.io/)
